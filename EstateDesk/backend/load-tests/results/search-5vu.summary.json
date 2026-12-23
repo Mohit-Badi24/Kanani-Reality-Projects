@@ -1,0 +1,154 @@
+{
+    "metrics": {
+        "data_sent": {
+            "count": 24302,
+            "rate": 2697.8661756909914
+        },
+        "http_req_sending": {
+            "max": 0.8189,
+            "p(90)": 0,
+            "p(95)": 0.29061500000000257,
+            "p(99)": 0.6281279999999999,
+            "avg": 0.031299468085106384,
+            "min": 0,
+            "med": 0
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "http_req_receiving": {
+            "p(95)": 1.0194,
+            "p(99)": 1.1416419999999978,
+            "avg": 0.5179005319148938,
+            "min": 0,
+            "med": 0.54145,
+            "max": 1.5508,
+            "p(90)": 0.9982300000000001
+        },
+        "checks": {
+            "passes": 376,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_connecting": {
+            "min": 0,
+            "med": 0,
+            "max": 4.0172,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 2.3348729999999995,
+            "avg": 0.06071436170212766
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 29.1327,
+            "p(90)": 5.278090000000002,
+            "p(95)": 7.3074450000000075,
+            "p(99)": 18.495327999999994,
+            "avg": 3.698160106382978,
+            "min": 1.0695,
+            "med": 2.81945
+        },
+        "data_received": {
+            "rate": 132267.71282860902,
+            "count": 1191449
+        },
+        "iterations": {
+            "count": 188,
+            "rate": 20.870662539293328
+        },
+        "http_reqs": {
+            "count": 188,
+            "rate": 20.870662539293328
+        },
+        "http_req_duration": {
+            "avg": 3.698160106382978,
+            "min": 1.0695,
+            "med": 2.81945,
+            "max": 29.1327,
+            "p(90)": 5.278090000000002,
+            "p(95)": 7.3074450000000075,
+            "p(99)": 18.495327999999994,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_req_blocked": {
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 2.3348729999999995,
+            "avg": 0.06373563829787235,
+            "min": 0,
+            "med": 0,
+            "max": 4.0172
+        },
+        "vus_max": {
+            "value": 5,
+            "min": 5,
+            "max": 5
+        },
+        "http_req_waiting": {
+            "min": 0.5184,
+            "med": 2.12395,
+            "max": 28.3574,
+            "p(90)": 4.66413,
+            "p(95)": 6.722225000000009,
+            "p(99)": 18.066077999999994,
+            "avg": 3.1489601063829795
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 5
+        },
+        "iteration_duration": {
+            "med": 203.5278,
+            "max": 231.6601,
+            "p(90)": 206.74844000000002,
+            "p(95)": 209.29147,
+            "p(99)": 221.275388,
+            "avg": 204.6189510638297,
+            "min": 201.834
+        },
+        "unexpected_errors": {
+            "passes": 0,
+            "fails": 188,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 188,
+            "value": 0
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "status is 200": {
+                "name": "status is 200",
+                "path": "::status is 200",
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 188,
+                "fails": 0
+            },
+            "has pagination metadata": {
+                "name": "has pagination metadata",
+                "path": "::has pagination metadata",
+                "id": "f246a38f5d55a245406a47885b13a7a8",
+                "passes": 188,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": ""
+    }
+}

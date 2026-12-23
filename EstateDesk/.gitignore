@@ -1,0 +1,30 @@
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output/
+tmp/
+*.tmp
+*.bak
+
+# Environment files & credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Database dumps, backups & logs
+dumps/
+backups/
+*.archive
+*.archive.gz
+*.bson
+*.log
+npm-debug.log*
+yarn-error.log*
+.DS_Store

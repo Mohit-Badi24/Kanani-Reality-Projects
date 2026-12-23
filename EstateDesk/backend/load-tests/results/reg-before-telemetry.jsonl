@@ -1,0 +1,3 @@
+{"ts":"2026-12-18T09:53:25.030Z","rssMB":69.16,"heapUsedMB":23.78,"heapTotalMB":35.93,"cpuPercent":87.56,"eventLoopDelayMs":{"p50":0,"p95":0,"p99":0,"max":0}}
+{"ts":"2026-12-18T09:53:26.037Z","rssMB":79.59,"heapUsedMB":23.56,"heapTotalMB":57.82,"cpuPercent":229.7,"eventLoopDelayMs":{"p50":15.4,"p95":39.49,"p99":71.89,"max":116.79}}
+{"ts":"2026-12-18T09:53:27.040Z","rssMB":80.05,"heapUsedMB":31.87,"heapTotalMB":57.82,"cpuPercent":320.7,"eventLoopDelayMs":{"p50":15.2,"p95":21.66,"p99":23.07,"max":23.64}}

@@ -1,0 +1,211 @@
+[
+  {
+    "label": "register-10vu",
+    "exitCode": 0,
+    "count": 40,
+    "rps": 48.26,
+    "avgMs": 187.42,
+    "p50Ms": 178.07,
+    "p95Ms": 233.71,
+    "p99Ms": 290.85,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 304.26,
+      "cpuPeak": 304.26,
+      "rssPeakMB": 78.27,
+      "elP95MaxMs": 23.87,
+      "elMaxMs": 65.44
+    }
+  },
+  {
+    "label": "diag-auth-50vu",
+    "exitCode": 0,
+    "count": 2285,
+    "rps": 243.07,
+    "avgMs": 123.25,
+    "p50Ms": 5.84,
+    "p95Ms": 681.26,
+    "p99Ms": 811.87,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 431.99,
+      "cpuPeak": 488.86,
+      "rssPeakMB": 123.5,
+      "elP95MaxMs": 23.59,
+      "elMaxMs": 40.08
+    },
+    "extras": {
+      "ep_me_ms": {
+        "avg": 7.74,
+        "p50": 4.56,
+        "p95": 21.87,
+        "p99": 51.22
+      },
+      "ep_login_ms": {
+        "avg": 586.59,
+        "p50": 650.42,
+        "p95": 811.96,
+        "p99": 844.77
+      },
+      "ep_csrf_ms": {
+        "avg": 3.93,
+        "p50": 2.11,
+        "p95": 14.17,
+        "p99": 28.5
+      },
+      "ep_refresh_ms": {
+        "avg": 10.79,
+        "p50": 6.97,
+        "p95": 28.52,
+        "p99": 61.7
+      },
+      "ep_logout_ms": {
+        "avg": 7.22,
+        "p50": 4.4,
+        "p95": 19.2,
+        "p99": 46.7
+      }
+    }
+  },
+  {
+    "label": "diag-mixed-100vu",
+    "exitCode": 0,
+    "count": 5697,
+    "rps": 504.71,
+    "avgMs": 17.57,
+    "p50Ms": 2.81,
+    "p95Ms": 140.47,
+    "p99Ms": 227.71,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 390.2,
+      "cpuPeak": 491.35,
+      "rssPeakMB": 179.07,
+      "elP95MaxMs": 20.87,
+      "elMaxMs": 28.8
+    },
+    "extras": {
+      "ep_login_ms": {
+        "avg": 156.86,
+        "p50": 151.45,
+        "p95": 250.26,
+        "p99": 275.94
+      },
+      "ep_list_ms": {
+        "avg": 3.2,
+        "p50": 2.33,
+        "p95": 7.78,
+        "p99": 16.04
+      },
+      "ep_logout_ms": {
+        "avg": 6.07,
+        "p50": 5.12,
+        "p95": 12.07,
+        "p99": 19.25
+      },
+      "ep_stats_ms": {
+        "avg": 2.67,
+        "p50": 1.93,
+        "p95": 7.05,
+        "p99": 15.03
+      },
+      "ep_detail_ms": {
+        "avg": 3.15,
+        "p50": 2.06,
+        "p95": 9.34,
+        "p99": 15.91
+      },
+      "ep_search_ms": {
+        "avg": 2.87,
+        "p50": 1.91,
+        "p95": 7.7,
+        "p99": 16.17
+      },
+      "ep_me_ms": {
+        "avg": 6.05,
+        "p50": 4.97,
+        "p95": 13.17,
+        "p99": 16.61
+      }
+    }
+  },
+  {
+    "label": "mixed-50vu",
+    "exitCode": 0,
+    "count": 2966,
+    "rps": 266.41,
+    "avgMs": 11.64,
+    "p50Ms": 2,
+    "p95Ms": 81.76,
+    "p99Ms": 146.47,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 233.08,
+      "cpuPeak": 312.54,
+      "rssPeakMB": 182.46,
+      "elP95MaxMs": 23.86,
+      "elMaxMs": 36.93
+    }
+  },
+  {
+    "label": "mixed-100vu",
+    "exitCode": 0,
+    "count": 5670,
+    "rps": 504.06,
+    "avgMs": 18.07,
+    "p50Ms": 2.38,
+    "p95Ms": 161.08,
+    "p99Ms": 258.61,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 389.78,
+      "cpuPeak": 482.94,
+      "rssPeakMB": 182.88,
+      "elP95MaxMs": 19.15,
+      "elMaxMs": 21.71
+    }
+  },
+  {
+    "label": "auth-50vu",
+    "exitCode": 0,
+    "count": 2185,
+    "rps": 228.45,
+    "avgMs": 132.29,
+    "p50Ms": 3.84,
+    "p95Ms": 831.32,
+    "p99Ms": 853.19,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 404.68,
+      "cpuPeak": 460.51,
+      "rssPeakMB": 183.5,
+      "elP95MaxMs": 22.59,
+      "elMaxMs": 25.72
+    }
+  },
+  {
+    "label": "auth-100vu",
+    "exitCode": 99,
+    "count": 2450,
+    "rps": 231.41,
+    "avgMs": 296.88,
+    "p50Ms": 4.18,
+    "p95Ms": 1918.26,
+    "p99Ms": 1948.31,
+    "errRate": 0,
+    "timeouts": 0,
+    "tel": {
+      "cpuAvg": 420.5,
+      "cpuPeak": 465.21,
+      "rssPeakMB": 184.64,
+      "elP95MaxMs": 20.66,
+      "elMaxMs": 24.54
+    }
+  }
+]

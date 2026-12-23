@@ -1,0 +1,154 @@
+{
+    "metrics": {
+        "http_req_blocked": {
+            "p(90)": 0,
+            "p(95)": 0.6058399999999998,
+            "p(99)": 2.3143719999999974,
+            "avg": 0.0915788043478261,
+            "min": 0,
+            "med": 0,
+            "max": 2.5458
+        },
+        "data_sent": {
+            "count": 20826,
+            "rate": 2311.1476842457787
+        },
+        "http_req_duration": {
+            "p(95)": 8.44969,
+            "p(99)": 34.134067999999985,
+            "avg": 6.245347282608698,
+            "min": 1.5558,
+            "med": 5.52575,
+            "max": 40.8113,
+            "p(90)": 7.595930000000003,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_req_sending": {
+            "p(90)": 0,
+            "p(95)": 0.567875,
+            "p(99)": 0.8704279999999922,
+            "avg": 0.07252771739130434,
+            "min": 0,
+            "med": 0,
+            "max": 2.5662
+        },
+        "checks": {
+            "passes": 368,
+            "fails": 0,
+            "value": 1
+        },
+        "data_received": {
+            "count": 1498013,
+            "rate": 166240.72197829979
+        },
+        "unexpected_errors": {
+            "passes": 0,
+            "fails": 184,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0,
+            "avg": 0,
+            "min": 0
+        },
+        "http_req_failed": {
+            "fails": 184,
+            "passes": 0,
+            "value": 0
+        },
+        "vus_max": {
+            "max": 5,
+            "value": 5,
+            "min": 5
+        },
+        "vus": {
+            "min": 1,
+            "max": 5,
+            "value": 1
+        },
+        "iteration_duration": {
+            "min": 202.2972,
+            "med": 207.38275,
+            "max": 246.2802,
+            "p(90)": 210.04683,
+            "p(95)": 211.963425,
+            "p(99)": 238.71357499999996,
+            "avg": 208.19663749999998
+        },
+        "http_req_receiving": {
+            "avg": 0.5351706521739129,
+            "min": 0,
+            "med": 0.5582,
+            "max": 1.5953,
+            "p(90)": 0.99895,
+            "p(95)": 1.0819799999999997,
+            "p(99)": 1.5374379999999999
+        },
+        "http_reqs": {
+            "count": 184,
+            "rate": 20.41924392111895
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 8.44969,
+            "p(99)": 34.134067999999985,
+            "avg": 6.245347282608698,
+            "min": 1.5558,
+            "med": 5.52575,
+            "max": 40.8113,
+            "p(90)": 7.595930000000003
+        },
+        "iterations": {
+            "count": 184,
+            "rate": 20.41924392111895
+        },
+        "http_req_connecting": {
+            "p(99)": 2.3143719999999974,
+            "avg": 0.059171739130434775,
+            "min": 0,
+            "med": 0,
+            "max": 2.5458,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_waiting": {
+            "p(99)": 33.33335699999999,
+            "avg": 5.637648913043481,
+            "min": 1.5558,
+            "med": 4.84645,
+            "max": 39.8078,
+            "p(90)": 6.986420000000002,
+            "p(95)": 7.8810449999999985
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "status is 200": {
+                "path": "::status is 200",
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 184,
+                "fails": 0,
+                "name": "status is 200"
+            },
+            "returns properties array": {
+                "path": "::returns properties array",
+                "id": "beb08956b908f23aa6aab19c6eb1f9e6",
+                "passes": 184,
+                "fails": 0,
+                "name": "returns properties array"
+            }
+        }
+    }
+}

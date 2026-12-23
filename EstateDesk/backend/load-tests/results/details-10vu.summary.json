@@ -1,0 +1,208 @@
+{
+    "metrics": {
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "p(99)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "iteration_duration": {
+            "max": 208.1576,
+            "p(90)": 205.30790000000002,
+            "p(95)": 205.80712499999998,
+            "p(99)": 207.25945000000002,
+            "avg": 203.73143404255325,
+            "min": 200.7646,
+            "med": 203.4521
+        },
+        "iterations": {
+            "count": 376,
+            "rate": 40.96118827187056
+        },
+        "http_reqs": {
+            "count": 377,
+            "rate": 41.07012760238086
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 377,
+            "value": 0
+        },
+        "unexpected_errors": {
+            "passes": 0,
+            "fails": 376,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_blocked": {
+            "avg": 0.06433766578249338,
+            "min": 0,
+            "med": 0,
+            "max": 5.0038,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 1.7194840000000062
+        },
+        "http_req_receiving": {
+            "p(95)": 1.0257,
+            "p(99)": 1.2122280000000005,
+            "avg": 0.516018302387268,
+            "min": 0,
+            "med": 0.5822,
+            "max": 1.5642,
+            "p(90)": 1.0077800000000001
+        },
+        "http_req_duration{expected_response:true}": {
+            "max": 6.0434,
+            "p(90)": 4.08572,
+            "p(95)": 4.3850999999999996,
+            "p(99)": 4.968808,
+            "avg": 2.849347214854112,
+            "min": 0.5554,
+            "med": 2.73
+        },
+        "http_req_duration": {
+            "p(99)": 4.968808,
+            "avg": 2.849347214854112,
+            "min": 0.5554,
+            "med": 2.73,
+            "max": 6.0434,
+            "p(90)": 4.08572,
+            "p(95)": 4.3850999999999996,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_req_connecting": {
+            "p(99)": 1.7083240000000057,
+            "avg": 0.053103978779840834,
+            "min": 0,
+            "med": 0,
+            "max": 4.0165,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_waiting": {
+            "med": 2.1715,
+            "max": 5.847,
+            "p(90)": 3.5536800000000004,
+            "p(95)": 3.9542599999999997,
+            "p(99)": 4.834060000000002,
+            "avg": 2.306671618037135,
+            "min": 0.512
+        },
+        "data_sent": {
+            "count": 41084,
+            "rate": 4475.663454684921
+        },
+        "http_req_sending": {
+            "max": 0.6672,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0.5965680000000004,
+            "avg": 0.026657294429708222,
+            "min": 0,
+            "med": 0
+        },
+        "vus": {
+            "value": 3,
+            "min": 3,
+            "max": 10
+        },
+        "data_received": {
+            "count": 686286,
+            "rate": 74763.53737858766
+        },
+        "checks": {
+            "passes": 752,
+            "fails": 0,
+            "value": 1
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        }
+    },
+    "setup_data": {
+        "propertyIds": [
+            "6b24f60a4f45741edb0c8253",
+            "6b24f60a4f45741edb0c8254",
+            "6b24f60a4f45741edb0c8255",
+            "6b24f60a4f45741edb0c8256",
+            "6b24f60a4f45741edb0c8257",
+            "6b24f60a4f45741edb0c8258",
+            "6b24f60a4f45741edb0c8259",
+            "6b24f60a4f45741edb0c825a",
+            "6b24f60a4f45741edb0c825b",
+            "6b24f60a4f45741edb0c825c",
+            "6b24f60a4f45741edb0c825d",
+            "6b24f60a4f45741edb0c825e",
+            "6b24f60a4f45741edb0c825f",
+            "6b24f60a4f45741edb0c8260",
+            "6b24f60a4f45741edb0c8261",
+            "6b24f60a4f45741edb0c8262",
+            "6b24f60a4f45741edb0c8263",
+            "6b24f60a4f45741edb0c8264",
+            "6b24f60a4f45741edb0c8265",
+            "6b24f60a4f45741edb0c8266",
+            "6b24f60a4f45741edb0c8267",
+            "6b24f60a4f45741edb0c8268",
+            "6b24f60a4f45741edb0c8269",
+            "6b24f60a4f45741edb0c826a",
+            "6b24f60a4f45741edb0c826b",
+            "6b24f60a4f45741edb0c826c",
+            "6b24f60a4f45741edb0c826d",
+            "6b24f60a4f45741edb0c826e",
+            "6b24f60a4f45741edb0c826f",
+            "6b24f60a4f45741edb0c8270",
+            "6b24f60a4f45741edb0c8271",
+            "6b24f60a4f45741edb0c8272",
+            "6b24f60a4f45741edb0c8273",
+            "6b24f60a4f45741edb0c8274",
+            "6b24f60a4f45741edb0c8275",
+            "6b24f60a4f45741edb0c8276",
+            "6b24f60a4f45741edb0c8277",
+            "6b24f60a4f45741edb0c8278",
+            "6b24f60a4f45741edb0c8279",
+            "6b24f60a4f45741edb0c827a",
+            "6b24f60a4f45741edb0c827b",
+            "6b24f60a4f45741edb0c827c",
+            "6b24f60a4f45741edb0c827d",
+            "6b24f60a4f45741edb0c827e",
+            "6b24f60a4f45741edb0c827f",
+            "6b24f60a4f45741edb0c8280",
+            "6b24f60a4f45741edb0c8281",
+            "6b24f60a4f45741edb0c8282",
+            "6b24f60a4f45741edb0c8283",
+            "6b24f60a4f45741edb0c8284"
+        ]
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "status is 200": {
+                "name": "status is 200",
+                "path": "::status is 200",
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 376,
+                "fails": 0
+            },
+            "property id matches": {
+                "name": "property id matches",
+                "path": "::property id matches",
+                "id": "1ac0789cad41430c461db61471f319bb",
+                "passes": 376,
+                "fails": 0
+            }
+        }
+    }
+}

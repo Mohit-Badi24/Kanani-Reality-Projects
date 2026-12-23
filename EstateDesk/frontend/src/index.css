@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+
+  /* Architectural Luxury Palette: Warm Ivory, Stone, Obsidian Charcoal & Champagne Bronze */
+  --color-ivory: #f8f6f1;
+  --color-travertine: #f1ede4;
+  --color-sand-100: #ebe6dc;
+  --color-sand-200: #ded8ca;
+  --color-sand-300: #ccc3b2;
+
+  --color-obsidian-950: #111214;
+  --color-obsidian-900: #181a1c;
+  --color-obsidian-800: #26292d;
+  --color-obsidian-700: #373b40;
+  --color-slate-600: #57595d;
+  --color-slate-500: #77746c;
+
+  --color-champagne-100: #f6efe2;
+  --color-champagne-200: #e7d6b1;
+  --color-champagne-400: #d1b273;
+  --color-champagne-500: #b38b41;
+  --color-champagne-600: #936f2b;
+  --color-champagne-700: #72541d;
+
+  /* Alias tokens */
+  --color-charcoal-950: #111214;
+  --color-charcoal-900: #181a1c;
+  --color-charcoal-800: #26292d;
+  --color-charcoal-600: #57595d;
+  --color-gold-600: #936f2b;
+  --color-gold-500: #b38b41;
+  --color-gold-100: #f6efe2;
+  --color-stone-50: #f8f6f1;
+  --color-stone-200: #ded8ca;
+
+  --shadow-editorial: 0 2px 12px -4px rgba(24, 26, 28, 0.06);
+  --shadow-elevated: 0 18px 40px -22px rgba(17, 18, 20, 0.24);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-obsidian-900);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-obsidian-900);
+    text-rendering: optimizeLegibility;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #ece7dc 25%, #f6f3ec 50%, #ece7dc 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

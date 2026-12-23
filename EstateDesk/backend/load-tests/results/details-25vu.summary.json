@@ -1,0 +1,208 @@
+{
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "status is 200": {
+                "fails": 0,
+                "name": "status is 200",
+                "path": "::status is 200",
+                "id": "6210a8cd14cd70477eba5c5e4cb3fb5f",
+                "passes": 938
+            },
+            "property id matches": {
+                "name": "property id matches",
+                "path": "::property id matches",
+                "id": "1ac0789cad41430c461db61471f319bb",
+                "passes": 938,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": ""
+    },
+    "metrics": {
+        "iteration_duration": {
+            "p(99)": 206.906861,
+            "avg": 203.07927846481837,
+            "min": 200.7316,
+            "med": 202.75885,
+            "max": 218.9448,
+            "p(90)": 204.40104,
+            "p(95)": 204.979095
+        },
+        "vus_max": {
+            "value": 25,
+            "min": 25,
+            "max": 25
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 0.7409,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0.5349220000000001,
+            "avg": 0.014479659211927584,
+            "min": 0
+        },
+        "http_req_waiting": {
+            "p(90)": 2.7971600000000003,
+            "p(95)": 3.242019999999998,
+            "p(99)": 5.1177420000000025,
+            "avg": 1.9309713525026633,
+            "min": 0.5026,
+            "med": 1.9147,
+            "max": 17.7471
+        },
+        "data_received": {
+            "count": 1661858,
+            "rate": 181151.2441063315
+        },
+        "checks": {
+            "passes": 1876,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "p(99)": 1.3110780000000004,
+            "avg": 0.037170926517571895,
+            "min": 0,
+            "med": 0,
+            "max": 4.0885,
+            "p(90)": 0
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 3.740159999999998,
+            "p(99)": 5.691960000000002,
+            "avg": 2.421327476038338,
+            "min": 0.5026,
+            "med": 2.1807,
+            "max": 18.2554,
+            "p(90)": 3.37344
+        },
+        "iterations": {
+            "count": 938,
+            "rate": 102.24692300529824
+        },
+        "http_req_blocked": {
+            "min": 0,
+            "med": 0,
+            "max": 4.6717,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 1.3110780000000004,
+            "avg": 0.04216048988285412
+        },
+        "unexpected_errors": {
+            "passes": 0,
+            "fails": 938,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_reqs": {
+            "count": 939,
+            "rate": 102.35592825370475
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 939,
+            "value": 0
+        },
+        "vus": {
+            "value": 4,
+            "min": 4,
+            "max": 25
+        },
+        "http_req_receiving": {
+            "p(95)": 1.02158,
+            "p(99)": 1.409634,
+            "avg": 0.4758764643237484,
+            "min": 0,
+            "med": 0.4718,
+            "max": 1.7041,
+            "p(90)": 1.0115800000000001
+        },
+        "data_sent": {
+            "count": 102342,
+            "rate": 11155.81513241816
+        },
+        "http_req_duration": {
+            "p(90)": 3.37344,
+            "p(95)": 3.740159999999998,
+            "p(99)": 5.691960000000002,
+            "avg": 2.421327476038338,
+            "min": 0.5026,
+            "med": 2.1807,
+            "max": 18.2554,
+            "thresholds": {
+                "p(95)<500": false
+            }
+        },
+        "http_req_tls_handshaking": {
+            "p(99)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        }
+    },
+    "setup_data": {
+        "propertyIds": [
+            "6b24f60a4f45741edb0c8253",
+            "6b24f60a4f45741edb0c8254",
+            "6b24f60a4f45741edb0c8255",
+            "6b24f60a4f45741edb0c8256",
+            "6b24f60a4f45741edb0c8257",
+            "6b24f60a4f45741edb0c8258",
+            "6b24f60a4f45741edb0c8259",
+            "6b24f60a4f45741edb0c825a",
+            "6b24f60a4f45741edb0c825b",
+            "6b24f60a4f45741edb0c825c",
+            "6b24f60a4f45741edb0c825d",
+            "6b24f60a4f45741edb0c825e",
+            "6b24f60a4f45741edb0c825f",
+            "6b24f60a4f45741edb0c8260",
+            "6b24f60a4f45741edb0c8261",
+            "6b24f60a4f45741edb0c8262",
+            "6b24f60a4f45741edb0c8263",
+            "6b24f60a4f45741edb0c8264",
+            "6b24f60a4f45741edb0c8265",
+            "6b24f60a4f45741edb0c8266",
+            "6b24f60a4f45741edb0c8267",
+            "6b24f60a4f45741edb0c8268",
+            "6b24f60a4f45741edb0c8269",
+            "6b24f60a4f45741edb0c826a",
+            "6b24f60a4f45741edb0c826b",
+            "6b24f60a4f45741edb0c826c",
+            "6b24f60a4f45741edb0c826d",
+            "6b24f60a4f45741edb0c826e",
+            "6b24f60a4f45741edb0c826f",
+            "6b24f60a4f45741edb0c8270",
+            "6b24f60a4f45741edb0c8271",
+            "6b24f60a4f45741edb0c8272",
+            "6b24f60a4f45741edb0c8273",
+            "6b24f60a4f45741edb0c8274",
+            "6b24f60a4f45741edb0c8275",
+            "6b24f60a4f45741edb0c8276",
+            "6b24f60a4f45741edb0c8277",
+            "6b24f60a4f45741edb0c8278",
+            "6b24f60a4f45741edb0c8279",
+            "6b24f60a4f45741edb0c827a",
+            "6b24f60a4f45741edb0c827b",
+            "6b24f60a4f45741edb0c827c",
+            "6b24f60a4f45741edb0c827d",
+            "6b24f60a4f45741edb0c827e",
+            "6b24f60a4f45741edb0c827f",
+            "6b24f60a4f45741edb0c8280",
+            "6b24f60a4f45741edb0c8281",
+            "6b24f60a4f45741edb0c8282",
+            "6b24f60a4f45741edb0c8283",
+            "6b24f60a4f45741edb0c8284"
+        ]
+    }
+}
